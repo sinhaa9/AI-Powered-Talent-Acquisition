@@ -1,0 +1,61 @@
+TALENT ACQUISITION AUTOMATION & AI PORTFOLIO
+Owner: Ankit Sinha
+GitHub: https://github.com/sinhaa9
+
+BACKGROUND
+12 years of Talent Acquisition experience, using AI and automation to improve
+how organisations hire, report, source talent, and support leadership decisions.
+
+PROJECT 1 — MEETX / INTERVIEW SCHEDULING AUTOMATION
+A pilot interview-scheduling automation concept built around the recruitment
+workflow and Avature environment.
+Portfolio description: reducing manual coordination and improving consistency
+in interview scheduling.
+Source-code status: no complete source code recovered. Do not publish internal
+Avature configuration, credentials, APIs, or company workflow details.
+
+PROJECT 2 — OFFER LETTER GENERATOR
+An Excel/VBA automation concept to reduce manual effort and standardise offer
+letter generation.
+Source-code status: the original complete macro was not recovered. Do not
+present a newly written replacement as the original project code.
+A public demonstration can be built later using fictional candidate data and
+a generic template.
+
+PROJECT 3 — EXECUTIVE RECRUITMENT DASHBOARD
+See 04_ExecutiveDashboard_ProjectNotes.txt.
+The dashboard architecture was discussed, but the original full module source
+was not available in the recovered history.
+
+PROJECT 4 — SUCCESSFACTORS OFFER DATA CLEANUP
+A macro workflow discussed in December 2026:
+- Group records by Job Req ID + Candidate Name
+- Retain the highest Offer Version
+- Carry forward Current Compensation (Annual) where required
+- Create a backup before cleaning
+- Remove older offer-version rows
+The included VBA file is a reconstructed implementation and must be tested
+against a sample workbook before use.
+
+PROJECT 5 — DUPLICATE ROW IDENTIFICATION
+A utility for checking duplicate records across columns A:Y.
+The included VBA file is a reconstructed implementation that highlights
+duplicates and does not delete records.
+
+PROJECT 6 — GLOBAL RECRUITMENT INTELLIGENCE
+AI-assisted talent mapping, international sourcing research, multilingual
+recruitment content, and market intelligence.
+Portfolio description only; no standalone codebase recovered.
+
+PROJECT 7 — LEADERSHIP & PERSONAL DEVELOPMENT
+Exploration of AI-assisted leadership development, structured learning,
+behavioural frameworks, reflection, and personal development.
+Portfolio description only; no standalone codebase recovered.
+
+PUBLICATION PRINCIPLES
+- Share generic, reusable examples rather than employer-specific internal tools.
+- Use synthetic candidate and compensation data.
+- Never publish candidate personal data, employee data, passwords, API keys,
+  internal URLs, confidential dashboards, or proprietary source code.
+- Clearly label prototypes, demos, and reconstructed examples.
+- Add a short README explaining the problem, approach, setup, and limitations.

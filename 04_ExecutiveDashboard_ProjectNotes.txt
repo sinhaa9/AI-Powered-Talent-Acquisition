@@ -1,0 +1,41 @@
+PROJECT: EXCEL EXECUTIVE DASHBOARD
+Workbook discussed: SEL_Positions Dashboard.xlsm
+
+PROJECT CONTEXT
+The dashboard was designed to turn raw position / hiring data into an executive
+view with a one-click refresh process and business-area selection.
+
+DISCUSSION-RECOVERED DESIGN
+- Existing raw data sheet: Main Sheet
+- Planned output sheets: Dashboard and Engine
+- Configuration sheet: Config
+- VBA modules discussed:
+  - modMain
+  - modReadData
+  - modCalculations
+  - modDashboard
+- Planned refresh flow:
+  RefreshDashboard
+      -> ReadMainSheet
+      -> CalculateKPIs
+      -> PopulateEngine
+      -> RenderDashboard
+
+DESIGN INTENT
+- One-click Refresh Dashboard
+- Business-area selection
+- Automated KPI calculations
+- Avoid reliance on pivot tables and worksheet formulas for core calculations
+- Separate raw data, calculation engine, configuration, and presentation layer
+
+SOURCE-CODE STATUS
+The complete original code for modMain, modReadData, modCalculations and
+modDashboard was not present in the conversation history available for recovery.
+This file is therefore project documentation, not executable VBA.
+
+PORTFOLIO PRESENTATION
+Describe this as an Excel/VBA executive reporting automation project.
+Do not claim specific time savings, adoption numbers, or business outcomes unless
+you can substantiate them.
+Before publishing screenshots or sample data, anonymise all company and employee
+information.

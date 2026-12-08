@@ -1,0 +1,58 @@
+ANKIT SINHA — VBA / AI AUTOMATION PORTFOLIO
+GitHub: https://github.com/sinhaa9
+
+IMPORTANT ABOUT THIS PACK
+This pack contains:
+1. Reconstructed, usable VBA examples based on the workflows discussed in our previous chats.
+2. Project documentation for work where the original full source code was not available in the recovered conversation history.
+
+The two VBA modules marked RECONSTRUCTED are fresh, transparent implementations of the described workflows. They are not claimed to be byte-for-byte copies of earlier code.
+The Executive Dashboard architecture and MeetX / Offer Letter Generator descriptions are project documentation, not executable source code.
+
+Before publishing:
+- Test every macro on a COPY of a workbook.
+- Replace sample headers / sheet names if your workbook uses different names.
+- Remove employer names, candidate details, compensation data, internal business information, and any confidential material.
+- Do not upload company-owned source code or data unless you have permission.
+- Do not claim a project is publicly deployed or widely adopted unless that is true.
+
+FILES
+01_CleanSuccessFactorsOffers.bas.txt
+   Reconstructed macro: groups offers by Job Req ID + Candidate Name,
+   keeps the highest Offer Version, backs up the source sheet, and removes
+   older offer-version rows. Uses column headers rather than fixed column letters.
+
+02_FindDuplicateRows_A_to_Y.bas.txt
+   Reconstructed utility: finds exact duplicate rows across columns A:Y
+   and highlights later duplicates. It does not delete anything.
+
+03_ExportDashboardToPowerPoint.bas.txt
+   Reconstructed starter macro: exports Dashboard!A1:L16 as an image
+   to the first slide of a PowerPoint presentation.
+
+04_ExecutiveDashboard_ProjectNotes.txt
+   Documentation of the Excel executive dashboard architecture discussed
+   previously. The original complete dashboard modules were not present
+   in the recovered conversation history, so this is not executable code.
+
+05_TA_Automation_Portfolio_Notes.txt
+   Honest project descriptions for MeetX, Offer Letter Generator,
+   recruitment automation, global recruiting, and leadership development.
+   These are documentation, not source code.
+
+HOW TO USE A VBA MODULE
+1. Open a COPY of your Excel workbook.
+2. Press ALT + F11 to open the VBA editor.
+3. Choose Insert > Module.
+4. Open the relevant .txt file in Notepad.
+5. Copy everything from Option Explicit through the end of the code.
+6. Paste into the new VBA module.
+7. Save the workbook as .xlsm if the macro is stored in that workbook.
+8. Run using ALT + F8, select the macro name, and click Run.
+
+For the duplicate-highlighting utility, run FindDuplicateRows_A_to_Y.
+For offer cleanup, run CleanSuccessFactorsOffers.
+For PowerPoint export, run ExportDashboardToPowerPoint.
+
+A macro stored in PERSONAL.XLSB can be used with ordinary .xlsx workbooks.
+If the macro is stored inside the workbook itself, save that workbook as .xlsm.
